@@ -146,3 +146,7 @@ p{margin:0 0 1em}
 .chat-form button{background:#1b8fa6}
 .hero .btn{background:#1b8fa6;border-color:#1b8fa6}
 .hero .btn.ghost{background:rgba(255,255,255,.18);border-color:#fff}
+
+.f-qr{display:flex;align-items:center;gap:14px;margin:18px 0 0}
+.f-qr img{background:#fff;padding:6px;border-radius:8px;display:block}
+.f-qr p{margin:0;font-size:.85rem;line-height:1.6}
