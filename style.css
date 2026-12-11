@@ -163,3 +163,6 @@ p{margin:0 0 1em}
 .line-box img{display:block;margin:0 auto;width:180px;height:180px}
 .line-btn{background:#06C755;border-color:#06C755;margin:8px 0 4px}
 .line-btn:hover{background:#05a648;border-color:#05a648}
+.qr-pair{display:flex;gap:10px}
+.qr-one{display:block;text-decoration:none}
+.qr-line p{color:#06C755}
